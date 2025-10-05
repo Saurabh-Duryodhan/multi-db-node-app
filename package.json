@@ -1,0 +1,20 @@
+{
+  "name": "multi-db-node-app",
+  "version": "1.0.0",
+  "description": "This application shows how relational and non-relational database configured in single node app.",
+  "license": "ISC",
+  "author": "Saurabh R. Duryodhan",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch ./src/server.js",
+    "start": "node ./src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.0",
+    "mysql2": "^3.15.1",
+    "sequelize": "^6.37.7"
+  }
+}
